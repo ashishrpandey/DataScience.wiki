@@ -7,5 +7,5 @@ Welcome to the DataScience wiki!
 * http://www.indiastat.com/    ## Paid data
 * http://secc.gov.in/          ## Socio-economic census data
 
-* Some good visualizations:
+### Some good visualizations:
 * http://www.indiaspend.com/wp-content/DataRoom/index.html
